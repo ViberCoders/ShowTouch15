@@ -1,0 +1,4 @@
+#!/bin/sh
+# replayd restarts on demand and picks up the tweak then.
+killall -9 replayd 2>/dev/null
+exit 0

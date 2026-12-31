@@ -1,0 +1,12 @@
+Package: com.0utlier.showtouch15
+Name: ShowTouch15
+Version: 1.1.3
+Architecture: iphoneos-arm
+Description: Shows where you touch the screen, always or only while recording. Also records the lock screen.
+Maintainer: Mango
+Author: Mango
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.2)
+Conflicts: com.lnx.showtouch
+Replaces: com.lnx.showtouch
+Icon: file:///var/jb/Library/PreferenceBundles/ShowTouch15Prefs.bundle/icon@3x.png
